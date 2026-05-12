@@ -1,0 +1,12 @@
+//
+// Created by Dmitriy on 5/12/26.
+//
+
+#include "BuildConfig.h"
+
+const Config BuildConfig;
+
+Config::Config()
+{
+    DEFAULT_PLUGIN_PATH = "/../plugins";
+}
