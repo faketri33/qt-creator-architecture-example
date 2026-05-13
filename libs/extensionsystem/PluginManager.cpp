@@ -39,3 +39,11 @@ void PluginManager::loadPlugins(const QString& root)
         }
     }
 }
+
+void PluginManager::addObject(VisibleAreaRegistry * obj) {
+    m_registry = obj;
+}
+
+VisibleAreaRegistry * PluginManager::registry() {
+    return m_registry;
+}

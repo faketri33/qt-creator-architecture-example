@@ -1,14 +1,22 @@
-set(CMAKE_AUTOMOC ON)
-set(CMAKE_AUTORCC ON)
-set(CMAKE_AUTOUIC ON)
-
-
 add_library(coreplugin SHARED
         CorePlugin.cpp
+        CorePlugin.h
+
+        MainWindow.cpp
+        MainWindow.h
+
+        VisibleAreaRegistry.cpp
+        VisibleAreaRegistry.h
+
+        DocumentSystem.cpp
+        DocumentSystem.h
 )
 
-target_include_directories(coreplugin PRIVATE
-        ${CMAKE_SOURCE_DIR}/app
+target_link_libraries(coreplugin PRIVATE
+        Qt6::Widgets
+        extension_system
 )
 
-target_link_libraries(coreplugin PRIVATE Qt6::Widgets)
+target_include_directories(coreplugin PUBLIC
+        ${CMAKE_CURRENT_SOURCE_DIR}
+)

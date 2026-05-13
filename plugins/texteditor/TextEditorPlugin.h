@@ -4,9 +4,11 @@
 
 #ifndef QT_ARCHITECTURE_TYPE_TEXTEDITOR_H
 #define QT_ARCHITECTURE_TYPE_TEXTEDITOR_H
-#include "../coreplugin/editormanager/IEditor.h"
 
-#include "../../app/IPlugin.h"
+#include <QObject>
+
+#include "../../libs/extensionsystem/IPlugin.h"
+
 
 class TextEditorPlugin : public QObject, public IPlugin {
     Q_OBJECT

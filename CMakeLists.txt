@@ -8,7 +8,8 @@ set(CMAKE_AUTOUIC ON)
 
 find_package(Qt6 REQUIRED COMPONENTS Widgets)
 
-add_subdirectory(app)
+add_subdirectory(libs/extensionsystem)
 add_subdirectory(buildconfig)
+add_subdirectory(app)
 add_subdirectory(plugins/coreplugin)
 add_subdirectory(plugins/texteditor)

@@ -3,17 +3,17 @@
 //
 
 #include "CorePlugin.h"
-#include <QMainWindow>
+
+#include "DocumentSystem.h"
+#include "MainWindow.h"
+#include "../../libs/extensionsystem/PluginManager.h"
 
 namespace Core {
 
-    static QMainWindow* g_window = nullptr;
-
-    bool CorePlugin::initialize(PluginManager*)
+    bool CorePlugin::initialize(PluginManager* pm)
     {
-        g_window = new QMainWindow();
-        g_window->resize(900, 600);
-        g_window->show();
+        const auto registry = new VisibleAreaRegistry();
+        pm->addObject(registry);
 
         return true;
     }

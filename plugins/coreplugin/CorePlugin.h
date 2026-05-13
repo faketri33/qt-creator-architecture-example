@@ -5,7 +5,7 @@
 #ifndef QT_ARCHITECTURE_TYPE_COREPLUGIN_H
 #define QT_ARCHITECTURE_TYPE_COREPLUGIN_H
 
-#include "../../app/IPlugin.h"
+#include "../../libs/extensionsystem/IPlugin.h"
 
 namespace Core {
 

@@ -1,0 +1,189 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="AutoImportSettings">
+    <option name="autoReloadType" value="SELECTIVE" />
+  </component>
+  <component name="CMakePresetLoader"><![CDATA[{
+  "useNewFormat": true
+}]]></component>
+  <component name="CMakeProjectFlavorService">
+    <option name="flavorId" value="CMakePlainProjectFlavor" />
+  </component>
+  <component name="CMakeReloadState">
+    <option name="reloaded" value="true" />
+  </component>
+  <component name="CMakeRunConfigurationManager">
+    <generated>
+      <config projectName="MiniIDE" targetName="MiniIDE" />
+      <config projectName="MiniIDE" targetName="texteditorplugin" />
+      <config projectName="MiniIDE" targetName="BuildConfig" />
+      <config projectName="MiniIDE" targetName="extension_system" />
+      <config projectName="MiniIDE" targetName="coreplugin" />
+    </generated>
+  </component>
+  <component name="CMakeSettings">
+    <configurations>
+      <configuration PROFILE_NAME="Debug" ENABLED="true" CONFIG_NAME="Debug" />
+    </configurations>
+  </component>
+  <component name="ChangeListManager">
+    <list default="true" id="e4e0d495-b8ff-4054-b12e-a71b46ca32f4" name="Changes" comment="">
+      <change afterPath="$PROJECT_DIR$/.idea/vcs.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Readme.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/libs/extensionsystem/CMakeLists.txt" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/plugins/coreplugin/DocumentSystem.cpp" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/plugins/coreplugin/DocumentSystem.h" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/plugins/coreplugin/FileContext.h" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/plugins/coreplugin/IVisibleArea.h" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/plugins/coreplugin/IVisibleAreaFactory.h" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/plugins/coreplugin/VisibleAreaRegistry.cpp" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/plugins/coreplugin/VisibleAreaRegistry.h" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/plugins/texteditor/TextEditArea.h" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/plugins/texteditor/TextEditorFactory.cpp" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/plugins/texteditor/TextEditorFactory.h" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/.gitignore" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/CMakeLists.txt" beforeDir="false" afterPath="$PROJECT_DIR$/CMakeLists.txt" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/app/CMakeLists.txt" beforeDir="false" afterPath="$PROJECT_DIR$/app/CMakeLists.txt" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/app/IPlugin.h" beforeDir="false" afterPath="$PROJECT_DIR$/libs/extensionsystem/IPlugin.h" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/app/PluginManager.cpp" beforeDir="false" afterPath="$PROJECT_DIR$/libs/extensionsystem/PluginManager.cpp" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/app/PluginManager.h" beforeDir="false" afterPath="$PROJECT_DIR$/libs/extensionsystem/PluginManager.h" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/app/main.cpp" beforeDir="false" afterPath="$PROJECT_DIR$/app/main.cpp" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/plugins/coreplugin/CMakeLists.txt" beforeDir="false" afterPath="$PROJECT_DIR$/plugins/coreplugin/CMakeLists.txt" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/plugins/coreplugin/CorePlugin.cpp" beforeDir="false" afterPath="$PROJECT_DIR$/plugins/coreplugin/CorePlugin.cpp" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/plugins/coreplugin/CorePlugin.h" beforeDir="false" afterPath="$PROJECT_DIR$/plugins/coreplugin/CorePlugin.h" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/plugins/coreplugin/MainWindow.cpp" beforeDir="false" afterPath="$PROJECT_DIR$/plugins/coreplugin/MainWindow.cpp" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/plugins/coreplugin/MainWindow.h" beforeDir="false" afterPath="$PROJECT_DIR$/plugins/coreplugin/MainWindow.h" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/plugins/coreplugin/editormanager/EditorManager.cpp" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/plugins/coreplugin/editormanager/EditorManager.h" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/plugins/coreplugin/editormanager/IEditor.h" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/plugins/texteditor/CMakeLists.txt" beforeDir="false" afterPath="$PROJECT_DIR$/plugins/texteditor/CMakeLists.txt" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/plugins/texteditor/TextEditorPlugin.cpp" beforeDir="false" afterPath="$PROJECT_DIR$/plugins/texteditor/TextEditorPlugin.cpp" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/plugins/texteditor/TextEditorPlugin.h" beforeDir="false" afterPath="$PROJECT_DIR$/plugins/texteditor/TextEditorPlugin.h" afterDir="false" />
+    </list>
+    <option name="SHOW_DIALOG" value="false" />
+    <option name="HIGHLIGHT_CONFLICTS" value="true" />
+    <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
+    <option name="LAST_RESOLUTION" value="IGNORE" />
+  </component>
+  <component name="ClangdSettings">
+    <option name="formatViaClangd" value="false" />
+  </component>
+  <component name="ExecutionTargetManager" SELECTED_TARGET="CMakeBuildProfile:Debug" />
+  <component name="Git.Settings">
+    <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$" />
+  </component>
+  <component name="GitHubPullRequestSearchHistory"><![CDATA[{
+  "lastFilter": {
+    "state": "OPEN",
+    "assignee": "faketri33"
+  }
+}]]></component>
+  <component name="GithubPullRequestsUISettings"><![CDATA[{
+  "selectedUrlAndAccountId": {
+    "url": "https://github.com/faketri33/qt-creator-architecture-example.git",
+    "accountId": "f8ee38b3-bac9-4fe2-8e03-877d2c812fe2"
+  }
+}]]></component>
+  <component name="MacroExpansionManager">
+    <option name="directoryName" value="Xslu3cvs" />
+  </component>
+  <component name="ProjectApplicationVersion">
+    <option name="ide" value="CLion" />
+    <option name="majorVersion" value="2026" />
+    <option name="minorVersion" value="1" />
+    <option name="productBranch" value="Classic" />
+  </component>
+  <component name="ProjectColorInfo"><![CDATA[{
+  "associatedIndex": 0
+}]]></component>
+  <component name="ProjectId" id="3Df8noiBLe61JzCvW6dsWYdecbE" />
+  <component name="ProjectViewState">
+    <option name="hideEmptyMiddlePackages" value="true" />
+    <option name="showLibraryContents" value="true" />
+  </component>
+  <component name="PropertiesComponent"><![CDATA[{
+  "keyToString": {
+    "CMake Application.MiniIDE.executor": "Run",
+    "ModuleVcsDetector.initialDetectionPerformed": "true",
+    "RunOnceActivity.RadMigrateCodeStyle": "true",
+    "RunOnceActivity.ShowReadmeOnStart": "true",
+    "RunOnceActivity.TerminalTabsStorage.copyFrom.TerminalArrangementManager.252": "true",
+    "RunOnceActivity.cidr.known.project.marker": "true",
+    "RunOnceActivity.git.unshallow": "true",
+    "RunOnceActivity.readMode.enableVisualFormatting": "true",
+    "RunOnceActivity.typescript.service.memoryLimit.init": "true",
+    "RunOnceActivity.west.config.association.type.startup.service": "true",
+    "SHARE_PROJECT_CONFIGURATION_FILES": "true",
+    "cf.first.check.clang-format": "false",
+    "cidr.known.project.marker": "true",
+    "codeWithMe.voiceChat.enabledByDefault": "false",
+    "git-widget-placeholder": "main",
+    "node.js.detected.package.eslint": "true",
+    "node.js.detected.package.tslint": "true",
+    "node.js.selected.package.eslint": "(autodetect)",
+    "node.js.selected.package.tslint": "(autodetect)",
+    "nodejs_package_manager_path": "npm",
+    "org.rust.first.attach.projects": "true",
+    "vue.rearranger.settings.migration": "true"
+  }
+}]]></component>
+  <component name="RunManager" selected="CMake Application.MiniIDE">
+    <configuration name="BuildConfig" type="CMakeRunConfiguration" factoryName="Application" REDIRECT_INPUT="false" ELEVATE="false" USE_EXTERNAL_CONSOLE="false" EMULATE_TERMINAL="false" PASS_PARENT_ENVS_2="true" PROJECT_NAME="MiniIDE" TARGET_NAME="BuildConfig" CONFIG_NAME="Debug">
+      <method v="2">
+        <option name="com.jetbrains.cidr.execution.CidrBuildBeforeRunTaskProvider$BuildBeforeRunTask" enabled="true" />
+      </method>
+    </configuration>
+    <configuration name="MiniIDE" type="CMakeRunConfiguration" factoryName="Application" REDIRECT_INPUT="false" ELEVATE="false" USE_EXTERNAL_CONSOLE="false" EMULATE_TERMINAL="false" PASS_PARENT_ENVS_2="true" PROJECT_NAME="MiniIDE" TARGET_NAME="MiniIDE" CONFIG_NAME="Debug" RUN_TARGET_PROJECT_NAME="MiniIDE" RUN_TARGET_NAME="MiniIDE">
+      <method v="2">
+        <option name="com.jetbrains.cidr.execution.CidrBuildBeforeRunTaskProvider$BuildBeforeRunTask" enabled="true" />
+      </method>
+    </configuration>
+    <configuration default="true" type="CMakeRunConfiguration" factoryName="Application" REDIRECT_INPUT="false" ELEVATE="false" USE_EXTERNAL_CONSOLE="false" EMULATE_TERMINAL="false" PASS_PARENT_ENVS_2="true">
+      <method v="2">
+        <option name="com.jetbrains.cidr.execution.CidrBuildBeforeRunTaskProvider$BuildBeforeRunTask" enabled="true" />
+      </method>
+    </configuration>
+    <configuration name="coreplugin" type="CMakeRunConfiguration" factoryName="Application" REDIRECT_INPUT="false" ELEVATE="false" USE_EXTERNAL_CONSOLE="false" EMULATE_TERMINAL="false" PASS_PARENT_ENVS_2="true" PROJECT_NAME="MiniIDE" TARGET_NAME="coreplugin" CONFIG_NAME="Debug">
+      <method v="2">
+        <option name="com.jetbrains.cidr.execution.CidrBuildBeforeRunTaskProvider$BuildBeforeRunTask" enabled="true" />
+      </method>
+    </configuration>
+    <configuration name="extension_system" type="CMakeRunConfiguration" factoryName="Application" REDIRECT_INPUT="false" ELEVATE="false" USE_EXTERNAL_CONSOLE="false" EMULATE_TERMINAL="false" PASS_PARENT_ENVS_2="true" PROJECT_NAME="MiniIDE" TARGET_NAME="extension_system" CONFIG_NAME="Debug">
+      <method v="2">
+        <option name="com.jetbrains.cidr.execution.CidrBuildBeforeRunTaskProvider$BuildBeforeRunTask" enabled="true" />
+      </method>
+    </configuration>
+    <configuration name="texteditorplugin" type="CMakeRunConfiguration" factoryName="Application" REDIRECT_INPUT="false" ELEVATE="false" USE_EXTERNAL_CONSOLE="false" EMULATE_TERMINAL="false" PASS_PARENT_ENVS_2="true" PROJECT_NAME="MiniIDE" TARGET_NAME="texteditorplugin" CONFIG_NAME="Debug">
+      <method v="2">
+        <option name="com.jetbrains.cidr.execution.CidrBuildBeforeRunTaskProvider$BuildBeforeRunTask" enabled="true" />
+      </method>
+    </configuration>
+    <list>
+      <item itemvalue="CMake Application.MiniIDE" />
+      <item itemvalue="CMake Application.BuildConfig" />
+      <item itemvalue="CMake Application.extension_system" />
+      <item itemvalue="CMake Application.coreplugin" />
+      <item itemvalue="CMake Application.texteditorplugin" />
+    </list>
+  </component>
+  <component name="TaskManager">
+    <task active="true" id="Default" summary="Default task">
+      <changelist id="e4e0d495-b8ff-4054-b12e-a71b46ca32f4" name="Changes" comment="" />
+      <created>1778661932466</created>
+      <option name="number" value="Default" />
+      <option name="presentableId" value="Default" />
+      <updated>1778661932466</updated>
+      <workItem from="1778661933476" duration="2963000" />
+    </task>
+    <servers />
+  </component>
+  <component name="TypeScriptGeneratedFilesManager">
+    <option name="version" value="3" />
+  </component>
+  <component name="VCPKGProject">
+    <isAutomaticCheckingOnLaunch value="false" />
+    <isAutomaticFoundErrors value="true" />
+    <isAutomaticReloadCMake value="true" />
+    <isAutomaticBootstrapAfterUpdate value="false" />
+  </component>
+</project>

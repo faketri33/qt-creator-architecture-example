@@ -4,23 +4,16 @@
 
 #include "TextEditorPlugin.h"
 
-#include <QApplication>
-#include <QPlainTextEdit>
-#include <QMainWindow>
+#include "TextEditorFactory.h"
+#include "PluginManager.h"
+#include "VisibleAreaRegistry.h"
 
-static QPlainTextEdit* editor = nullptr;
 
-bool TextEditorPlugin::initialize(PluginManager*)
+bool TextEditorPlugin::initialize(PluginManager* pm)
 {
-    editor = new QPlainTextEdit();
-    editor->setPlainText("Hello from dynamic plugin");
-
-    // ищем MainWindow через parent (упрощение)
-    for (QWidget* w : QApplication::topLevelWidgets()) {
-        if (auto mw = qobject_cast<QMainWindow*>(w)) {
-            mw->setCentralWidget(editor);
-        }
-    }
+    qDebug() << "TextEditorPlugin initialized";
+    pm->registry()->registerFactory(new TextEditorFactory());
+    qDebug() << "TextEditor registered factory";
 
     return true;
 }
