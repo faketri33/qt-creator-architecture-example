@@ -27,39 +27,7 @@
     </configurations>
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="e4e0d495-b8ff-4054-b12e-a71b46ca32f4" name="Changes" comment="">
-      <change afterPath="$PROJECT_DIR$/.idea/vcs.xml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/Readme.md" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/libs/extensionsystem/CMakeLists.txt" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/plugins/coreplugin/DocumentSystem.cpp" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/plugins/coreplugin/DocumentSystem.h" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/plugins/coreplugin/FileContext.h" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/plugins/coreplugin/IVisibleArea.h" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/plugins/coreplugin/IVisibleAreaFactory.h" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/plugins/coreplugin/VisibleAreaRegistry.cpp" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/plugins/coreplugin/VisibleAreaRegistry.h" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/plugins/texteditor/TextEditArea.h" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/plugins/texteditor/TextEditorFactory.cpp" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/plugins/texteditor/TextEditorFactory.h" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/.idea/.gitignore" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/CMakeLists.txt" beforeDir="false" afterPath="$PROJECT_DIR$/CMakeLists.txt" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/app/CMakeLists.txt" beforeDir="false" afterPath="$PROJECT_DIR$/app/CMakeLists.txt" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/app/IPlugin.h" beforeDir="false" afterPath="$PROJECT_DIR$/libs/extensionsystem/IPlugin.h" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/app/PluginManager.cpp" beforeDir="false" afterPath="$PROJECT_DIR$/libs/extensionsystem/PluginManager.cpp" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/app/PluginManager.h" beforeDir="false" afterPath="$PROJECT_DIR$/libs/extensionsystem/PluginManager.h" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/app/main.cpp" beforeDir="false" afterPath="$PROJECT_DIR$/app/main.cpp" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/plugins/coreplugin/CMakeLists.txt" beforeDir="false" afterPath="$PROJECT_DIR$/plugins/coreplugin/CMakeLists.txt" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/plugins/coreplugin/CorePlugin.cpp" beforeDir="false" afterPath="$PROJECT_DIR$/plugins/coreplugin/CorePlugin.cpp" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/plugins/coreplugin/CorePlugin.h" beforeDir="false" afterPath="$PROJECT_DIR$/plugins/coreplugin/CorePlugin.h" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/plugins/coreplugin/MainWindow.cpp" beforeDir="false" afterPath="$PROJECT_DIR$/plugins/coreplugin/MainWindow.cpp" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/plugins/coreplugin/MainWindow.h" beforeDir="false" afterPath="$PROJECT_DIR$/plugins/coreplugin/MainWindow.h" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/plugins/coreplugin/editormanager/EditorManager.cpp" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/plugins/coreplugin/editormanager/EditorManager.h" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/plugins/coreplugin/editormanager/IEditor.h" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/plugins/texteditor/CMakeLists.txt" beforeDir="false" afterPath="$PROJECT_DIR$/plugins/texteditor/CMakeLists.txt" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/plugins/texteditor/TextEditorPlugin.cpp" beforeDir="false" afterPath="$PROJECT_DIR$/plugins/texteditor/TextEditorPlugin.cpp" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/plugins/texteditor/TextEditorPlugin.h" beforeDir="false" afterPath="$PROJECT_DIR$/plugins/texteditor/TextEditorPlugin.h" afterDir="false" />
-    </list>
+    <list default="true" id="e4e0d495-b8ff-4054-b12e-a71b46ca32f4" name="Changes" comment="" />
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
     <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
@@ -173,7 +141,7 @@
       <option name="number" value="Default" />
       <option name="presentableId" value="Default" />
       <updated>1778661932466</updated>
-      <workItem from="1778661933476" duration="2963000" />
+      <workItem from="1778661933476" duration="3777000" />
     </task>
     <servers />
   </component>
